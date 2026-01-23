@@ -10,6 +10,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  
   cupertino_icons: ^1.0.8
 
   # Scanner QR Code dengan kamera
@@ -25,28 +26,34 @@ dependencies:
   screenshot: ^3.0.0
 
   # Share ke aplikasi lain
-  share_plus: ^10.0.1
+  share_plus: ^12.0.1
+
+  pdf: ^3.11.3                  # Latest stabil untuk generate PDF
+  printing: ^5.14.2             # Untuk preview & print PDF
+  path_provider: ^2.1.5         # Untuk akses direktori file (Downloads)
+  open_file: ^3.5.0             # Untuk buka PDF setelah generate (opsional)
+  shared_preferences: ^2.2.2
+  image_picker: ^1.1.2
+  file_picker: ^8.1.2
+  url_launcher: ^6.3.0
+  firebase_core: ^4.3.0
+  device_preview: ^1.3.1
+  universal_html: ^2.2.4
+
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^6.0.0
-  
-  # UI Testing preview
-  device_preview: ^1.3.1
 
 flutter:
-  # Aktifkan Material Design icons
   uses-material-design: true
-  
-  # Daftar folder assets (akhiri dengan / agar seluruh isi folder terbaca)
+
+  # Konfigurasi Assets
   assets:
     - assets/images/
-    - assets/fonts/
-    # Jika ada file spesifik:
-    # - assets/images/splash.png
-  
-  # Custom font: Manrope (Regular, Medium, SemiBold, Bold)
+
+  # Konfigurasi Font Kustom
   fonts:
     - family: Manrope
       fonts:

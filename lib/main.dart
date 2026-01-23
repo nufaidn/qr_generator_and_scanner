@@ -7,6 +7,8 @@ import 'ui/splash_screen.dart';
 import 'ui/home_screen.dart';
 import 'ui/qr_generator_screen.dart';
 import 'ui/qr_scanner_screen.dart';
+import 'ui/scan_history_screen.dart';
+import 'ui/saved_qr_screen.dart';
 
 void main() {
   runApp(
@@ -28,7 +30,7 @@ class MainApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       // Integrasi Device Preview (wajib ketiga baris ini)
-      useInheritedMediaQuery: true,
+      // useInheritedMediaQuery is deprecated and removed
       locale: DevicePreview.locale(context),
       builder: DevicePreview.appBuilder,
 
@@ -39,7 +41,7 @@ class MainApp extends StatelessWidget {
       theme: ThemeData(
         fontFamily: 'Manrope',
         colorScheme: ColorScheme.fromSeed(
-          seedColor: const Color(0xFF553FB8), // warna brand utama
+          seedColor: const Color.fromARGB(255, 54, 170, 187), // warna tema UI
           brightness: Brightness.light,
         ),
         useMaterial3: true,
@@ -58,6 +60,8 @@ class MainApp extends StatelessWidget {
         '/home': (context) => const HomeScreen(),
         '/create': (context) => const QrGeneratorScreen(),
         '/scan': (context) => const QrScannerScreen(),
+        '/history': (context) => const ScanHistoryScreen(),
+        '/saved': (context) => const SavedQrScreen(),
       },
     );
   }

@@ -1,0 +1,98 @@
+﻿Analyzing qr_generator_and_scanner...                           
+
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\home_screen.dart:84:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\home_screen.dart:112:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\home_screen.dart:161:44 - deprecated_member_use
+  error - The method '_UserProfileCard' isn't defined for the type '_HomeScreenState' - lib\ui\home_screen.dart:177:23 - undefined_method
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\home_screen.dart:193:51 - deprecated_member_use
+  error - The method '_MenuButton' isn't defined for the type '_HomeScreenState' - lib\ui\home_screen.dart:279:27 - undefined_method
+  error - The method '_MenuButton' isn't defined for the type '_HomeScreenState' - lib\ui\home_screen.dart:291:27 - undefined_method
+  error - The method '_MenuButton' isn't defined for the type '_HomeScreenState' - lib\ui\home_screen.dart:303:27 - undefined_method
+  error - The method '_MenuButton' isn't defined for the type '_HomeScreenState' - lib\ui\home_screen.dart:315:27 - undefined_method
+warning - The value of the local variable 'anchor' isn't used - lib\ui\home_screen.dart:571:17 - unused_local_variable
+   info - 'Share' is deprecated and shouldn't be used. Use SharePlus instead - lib\ui\home_screen.dart:588:17 - deprecated_member_use
+   info - 'shareXFiles' is deprecated and shouldn't be used. Use SharePlus.instance.share() instead - lib\ui\home_screen.dart:588:23 - deprecated_member_use
+  error - Classes can't be declared inside other classes - lib\ui\home_screen.dart:617:1 - class_in_class
+  error - Expected a class member - lib\ui\home_screen.dart:617:24 - expected_class_member
+   info - Missing type annotation - lib\ui\home_screen.dart:617:32 - strict_top_level_inference
+   info - The variable name 'StatelessWidget' isn't a lowerCamelCase identifier - lib\ui\home_screen.dart:617:32 - non_constant_identifier_names
+  error - Methods must have an explicit list of parameters - lib\ui\home_screen.dart:617:32 - missing_method_parameters
+  error - The name '_UserProfileCard' isn't a class - lib\ui\home_screen.dart:618:9 - creation_with_non_type
+  error - Expected to find ',' - lib\ui\home_screen.dart:618:36 - expected_token
+  error - The getter 'user' isn't defined for the type '_HomeScreenState' - lib\ui\home_screen.dart:618:41 - undefined_getter
+warning - The declaration 'build' isn't referenced - lib\ui\home_screen.dart:623:10 - unused_element
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\home_screen.dart:631:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\home_screen.dart:651:38 - deprecated_member_use
+  error - The final variable 'user' can't be read because it's potentially unassigned at this point - lib\ui\home_screen.dart:660:43 - read_potentially_unassigned_final
+  error - The final variable 'user' can't be read because it's potentially unassigned at this point - lib\ui\home_screen.dart:672:28 - read_potentially_unassigned_final
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\home_screen.dart:688:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\home_screen.dart:691:46 - deprecated_member_use
+  error - The final variable 'user' can't be read because it's potentially unassigned at this point - lib\ui\home_screen.dart:704:29 - read_potentially_unassigned_final
+  error - Classes can't be declared inside other classes - lib\ui\home_screen.dart:728:1 - class_in_class
+  error - Expected a class member - lib\ui\home_screen.dart:728:19 - expected_class_member
+   info - Missing type annotation - lib\ui\home_screen.dart:728:27 - strict_top_level_inference
+   info - The variable name 'StatelessWidget' isn't a lowerCamelCase identifier - lib\ui\home_screen.dart:728:27 - non_constant_identifier_names
+  error - Methods must have an explicit list of parameters - lib\ui\home_screen.dart:728:27 - missing_method_parameters
+  error - The name 'StatelessWidget' is already defined - lib\ui\home_screen.dart:728:27 - duplicate_definition
+  error - The name '_MenuButton' isn't a class - lib\ui\home_screen.dart:729:9 - creation_with_non_type
+  error - Expected to find ',' - lib\ui\home_screen.dart:730:14 - expected_token
+  error - The getter 'icon' isn't defined for the type '_HomeScreenState' - lib\ui\home_screen.dart:730:19 - undefined_getter
+  error - Expected to find ',' - lib\ui\home_screen.dart:731:14 - expected_token
+  error - The getter 'label' isn't defined for the type '_HomeScreenState' - lib\ui\home_screen.dart:731:19 - undefined_getter
+  error - Expected to find ',' - lib\ui\home_screen.dart:732:14 - expected_token
+  error - The getter 'subtitle' isn't defined for the type '_HomeScreenState' - lib\ui\home_screen.dart:732:19 - undefined_getter
+  error - Expected to find ',' - lib\ui\home_screen.dart:733:14 - expected_token
+  error - The getter 'color' isn't defined for the type '_HomeScreenState' - lib\ui\home_screen.dart:733:19 - undefined_getter
+  error - Expected to find ',' - lib\ui\home_screen.dart:734:14 - expected_token
+  error - The getter 'gradient' isn't defined for the type '_HomeScreenState' - lib\ui\home_screen.dart:734:19 - undefined_getter
+  error - The getter 'route' isn't defined for the type '_HomeScreenState' - lib\ui\home_screen.dart:735:10 - undefined_getter
+  error - The getter 'onPressed' isn't defined for the type '_HomeScreenState' - lib\ui\home_screen.dart:736:10 - undefined_getter
+warning - The declaration 'build' isn't referenced - lib\ui\home_screen.dart:748:10 - unused_element
+  error - The final variable 'onPressed' can't be read because it's potentially unassigned at this point - lib\ui\home_screen.dart:751:14 - read_potentially_unassigned_final
+warning - The operand must be 'null', so the condition is always 'false' - lib\ui\home_screen.dart:751:28 - unnecessary_null_comparison
+  error - The final variable 'route' can't be read because it's potentially unassigned at this point - lib\ui\home_screen.dart:751:28 - read_potentially_unassigned_final
+  error - The final variable 'route' can't be read because it's potentially unassigned at this point - lib\ui\home_screen.dart:751:45 - read_potentially_unassigned_final
+warning - The '!' will have no effect because the receiver can't be null - lib\ui\home_screen.dart:751:50 - unnecessary_non_null_assertion
+  error - The final variable 'route' can't be read because it's potentially unassigned at this point - lib\ui\home_screen.dart:752:48 - read_potentially_unassigned_final
+warning - The '!' will have no effect because the receiver can't be null - lib\ui\home_screen.dart:752:53 - unnecessary_non_null_assertion
+  error - The final variable 'gradient' can't be read because it's potentially unassigned at this point - lib\ui\home_screen.dart:757:21 - read_potentially_unassigned_final
+  error - The final variable 'color' can't be read because it's potentially unassigned at this point - lib\ui\home_screen.dart:760:22 - read_potentially_unassigned_final
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\home_screen.dart:760:28 - deprecated_member_use
+  error - The final variable 'icon' can't be read because it's potentially unassigned at this point - lib\ui\home_screen.dart:775:19 - read_potentially_unassigned_final
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\home_screen.dart:794:43 - deprecated_member_use
+  error - The final variable 'icon' can't be read because it's potentially unassigned at this point - lib\ui\home_screen.dart:798:23 - read_potentially_unassigned_final
+  error - The final variable 'label' can't be read because it's potentially unassigned at this point - lib\ui\home_screen.dart:809:25 - read_potentially_unassigned_final
+  error - The final variable 'subtitle' can't be read because it's potentially unassigned at this point - lib\ui\home_screen.dart:819:25 - read_potentially_unassigned_final
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\home_screen.dart:821:47 - deprecated_member_use
+  error - Expected to find '}' - lib\ui\home_screen.dart:836:1 - expected_token
+warning - The value of the local variable 'anchor' isn't used - lib\ui\qr_generator_screen.dart:154:17 - unused_local_variable
+   info - 'Share' is deprecated and shouldn't be used. Use SharePlus instead - lib\ui\qr_generator_screen.dart:177:17 - deprecated_member_use
+   info - 'shareXFiles' is deprecated and shouldn't be used. Use SharePlus.instance.share() instead - lib\ui\qr_generator_screen.dart:177:23 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\qr_generator_screen.dart:300:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\qr_generator_screen.dart:325:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\qr_generator_screen.dart:349:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\qr_generator_screen.dart:411:63 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\qr_generator_screen.dart:667:19 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\qr_generator_screen.dart:672:26 - deprecated_member_use
+warning - The declaration '_buildNeumorphicButton' isn't referenced - lib\ui\qr_generator_screen.dart:702:10 - unused_element
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\qr_scanner_screen.dart:148:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\qr_scanner_screen.dart:183:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\qr_scanner_screen.dart:208:54 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\qr_scanner_screen.dart:210:54 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\qr_scanner_screen.dart:216:61 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\qr_scanner_screen.dart:238:49 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\ui\qr_scanner_screen.dart:307:44 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\ui\qr_scanner_screen.dart:354:7 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\ui\qr_scanner_screen.dart:412:44 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\ui\qr_scanner_screen.dart:467:9 - use_build_context_synchronously
+warning - The value of the local variable 'paint' isn't used - lib\ui\qr_scanner_screen.dart:575:11 - unused_local_variable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\qr_scanner_screen.dart:773:33 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\ui\scan_history_screen.dart:48:26 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\scan_history_screen.dart:89:31 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\scan_history_screen.dart:114:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\scan_history_screen.dart:133:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\scan_history_screen.dart:149:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\scan_history_screen.dart:167:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\scan_history_screen.dart:273:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\ui\scan_history_screen.dart:298:43 - deprecated_member_use
+

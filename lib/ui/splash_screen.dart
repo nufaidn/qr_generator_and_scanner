@@ -22,7 +22,7 @@ void initState() {
 @override
 Widget build(BuildContext context) {
   return Scaffold(
-    backgroundColor: const Color(0xFF553FB8), // Warna brand utama
+    backgroundColor: const Color.fromARGB(255, 54, 170, 187), // Warna brand utama
     body: Center(
       child: Column(
         mainAxisAlignment: MainAxisAlignment.center,
@@ -34,7 +34,7 @@ Widget build(BuildContext context) {
           ),
           const SizedBox(height: 24),
           const Text(
-            'QRODE',
+            'QR S&G',
             style: TextStyle(
               color: Colors.white,
               fontFamily: 'Manrope',
@@ -45,7 +45,7 @@ Widget build(BuildContext context) {
           ),
           const SizedBox(height: 8),
           const Text(
-            'QR Generator & Scanner',
+            'QR Scanner & Generator',
             style: TextStyle(
               color: Colors.white70,
               fontSize: 16,
